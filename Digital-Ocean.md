@@ -1,5 +1,3 @@
-# Digital Ocean
-
 The [ccswim_viz](https://github.com/nickmatthews713/ccswim_viz) and [ccswims-api](https://github.com/nickmatthews713/ccswims-api) applications are hosted on a virtual machine on Digital Ocean. 
 
 ## VM Overview
