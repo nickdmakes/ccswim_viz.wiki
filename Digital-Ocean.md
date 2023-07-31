@@ -53,4 +53,8 @@ systemctl stop nginx.service
 /etc/ssl/certs/www_ccswimviz_com.crt
 ```
 
-
+## CCSwims-API
+The ccswims-api is a WSGI server run as a system service with the Python package Gunicorn.
+```sh
+/etc/systemd/system/ccswims-api.service
+```
