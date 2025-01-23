@@ -8,7 +8,7 @@ The [ccswim_viz](https://github.com/nickmatthews713/ccswim_viz) and [ccswims-api
 - **Public IP**: 68.183.121.61
 
 ### Domain -> ccswimviz.com
-the domain is registered through Namecheap under Nicks's account (nickd.mf7@gmail.com). The Domain Name Servers have been set to redirect to Digital Ocean (ns1.digitalocean.com, ns2.digitalocean.com, ns3.digitalocean.com). SSL is registered alongside the domain in Namecheap and was verified via CNAME.
+the domain is registered through Namecheap. The Domain Name Servers have been set to redirect to Digital Ocean (ns1.digitalocean.com, ns2.digitalocean.com, ns3.digitalocean.com). SSL is registered alongside the domain in Namecheap and was verified via CNAME.
 
 ## Nginx
 
